@@ -4,5 +4,4 @@ El módulo profesional **"Proyecto de Desarrollo de Aplicaciones Web"** tiene co
 
 El alumno debe presentar en la fecha indicada una aplicación web completa, sin errores y accesible desde internet con los requisitos que se piden por cada asignatura. En algunos casos se puede aprovechar el trabajo que se desempeña en la empresa durante la FCT para la realización del proyecto. Por ejemplo, si el trabajo en la empresa consiste en crear una web corporativa que incluya una tienda on-line de sus productos,se podría presentar perfectamente como proyecto.
 
-Si el trabajo en la empresa es disperso y se "tocan" muchas y variadas aplicaciones, no se
-podría defender como proyecto porque no se trata de una aplicación completa.
+Si el trabajo en la empresa es disperso y se "tocan" muchas y variadas aplicaciones, no se podría defender como proyecto porque no se trata de una aplicación completa.
