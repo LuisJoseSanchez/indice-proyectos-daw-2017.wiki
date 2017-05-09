@@ -1,0 +1,1 @@
+ * Hacer un listado de las funcionalidades de la aplicación en inglés y español y añadirlo con enlace en la aplicación web.
