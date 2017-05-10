@@ -63,6 +63,7 @@ Las exposiciones comienzan todos los días a las 9:15h.
 * Moreno Hernández, Eduardo Jesús
 * Navarro Ortiz, José
 * Ortega Padilla, Alberto
+* Pastor Rueda, Daniel
 * Reina Benítez, Francisco Javier
 * Rodríguez Naranjo, Moisés
 * Sánchez Cañete, María Dolores
