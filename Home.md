@@ -34,31 +34,22 @@ Las exposiciones comienzan todos los días a las 9:15h.
 
 * Agüera Jiménez, Alejandro José
 * Antakov, Yanis
-* Arroyo Escudero, José Antonio
 * Barroso Del Río, Ángel
 * Bernal Guerrero, David
 * Bernal Guerrero, Javier
 * Brindusoiu, Constantín
 * Calahorro Jiménez, Miguel
-* Castillo Santana, Junior Miguel
 * Entrambasaguas Espinosa, Ernesto Manuel
 * Ferioli Núñez, Eliana Mariel
-* García Van Der Sander, Alba
-
-### Miércoles 14 de junio de 2017
-
-* Girón Ramírez, Pablo
 * González Rojo, Rafael
 * Gutiérrez Luna, María Belén
 * Jiménez Martín, Moisés
-* Jurado Moreno, Carlos
+
+### Miércoles 14 de junio de 2017
+
 * Lara García, Daniel
 * López Mompean, Rubén
 * López Ortiz, Alejandro
-
-### Jueves 15 de junio de 2017
-
-* Martín Gámez, Antonio
 * Montiel Bravo, Isaías
 * Moreno Hernández, Eduardo Jesús
 * Navarro Ortiz, José
@@ -69,4 +60,15 @@ Las exposiciones comienzan todos los días a las 9:15h.
 * Sánchez Cañete, María Dolores
 * Téllez Santana, María Elena
 * Valenzuela Asensio, Esaú
+
+
+### Jueves 15 de junio de 2017
+
+* Arroyo Escudero, José Antonio
+* Castillo Santana, Junior Miguel
+* García Van Der Sander, Alba
+* Girón Ramírez, Pablo
+* Jurado Moreno, Carlos
+* Martín Gámez, Antonio
 * Zambrana Naranjo, Alejandro
+
