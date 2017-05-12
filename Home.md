@@ -47,13 +47,13 @@ Las exposiciones comienzan todos los días a las 9:15h.
 
 ### Miércoles 14 de junio de 2017
 
+* Girón Ramírez, Pablo
 * Lara García, Daniel
 * López Mompean, Rubén
 * López Ortiz, Alejandro
 * Montiel Bravo, Isaías
 * Moreno Hernández, Eduardo Jesús
 * Navarro Ortiz, José
-* Ortega Padilla, Alberto
 * Pastor Rueda, Daniel
 * Reina Benítez, Francisco Javier
 * Rodríguez Naranjo, Moisés
@@ -67,8 +67,8 @@ Las exposiciones comienzan todos los días a las 9:15h.
 * Arroyo Escudero, José Antonio
 * Castillo Santana, Junior Miguel
 * García Van Der Sander, Alba
-* Girón Ramírez, Pablo
 * Jurado Moreno, Carlos
 * Martín Gámez, Antonio
+* Ortega Padilla, Alberto
 * Zambrana Naranjo, Alejandro
 
