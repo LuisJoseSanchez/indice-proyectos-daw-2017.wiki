@@ -43,7 +43,8 @@ Las exposiciones comienzan todos los días a las 9:15h.
 * Ferioli Núñez, Eliana Mariel
 * González Rojo, Rafael
 * Gutiérrez Luna, María Belén
-* Jiménez Martín, Moisés
+* Téllez Santana, María Elena
+
 
 ### Miércoles 14 de junio de 2017
 
@@ -58,7 +59,7 @@ Las exposiciones comienzan todos los días a las 9:15h.
 * Reina Benítez, Francisco Javier
 * Rodríguez Naranjo, Moisés
 * Sánchez Cañete, María Dolores
-* Téllez Santana, María Elena
+* Jiménez Martín, Moisés
 * Valenzuela Asensio, Esaú
 
 
